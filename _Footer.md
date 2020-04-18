@@ -1,0 +1,1 @@
+[Readme](https://github.com/Fachschaft5/fs5bot/blob/master/README.md) | [Contribution guidelines](https://github.com/Fachschaft5/fs5bot/blob/master/CONTRIBUTING.md) | [Contributor Covenant Code of Conduct](https://github.com/Fachschaft5/fs5bot/blob/master/CODE_OF_CONDUCT.md) | [Create a Issue](https://github.com/Fachschaft5/fs5bot/issues/new/choose)
